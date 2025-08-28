@@ -1,0 +1,19 @@
+```python
+import random
+
+def generate_random_number_list(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+def find_max_number_in_list(number_list):
+    return max(number_list)
+
+def main():
+    random_number_list = generate_random_number_list(10)
+    max_number = find_max_number_in_list(random_number_list)
+
+    print("Random number list:", random_number_list)
+    print("Max number in the list:", max_number)
+
+if __name__ == "__main__":
+    main()
+```
